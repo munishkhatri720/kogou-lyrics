@@ -28,5 +28,5 @@
     ```
 
 ### Screenshots
-![Screenshot 1](https://raw.githubusercontent.com/munishkhatri720/kogou-lyrics/main/screenshots/01.png)
-![Screenshot 2](https://raw.githubusercontent.com/munishkhatri720/kogou-lyrics/main/screenshots/02.png)    
+![Screenshot 1](https://raw.githubusercontent.com/munishkhatri720/kogou-lyrics/refs/heads/master/screenshots/01.png)
+![Screenshot 2](https://raw.githubusercontent.com/munishkhatri720/kogou-lyrics/refs/heads/master/screenshots/02.png)    
